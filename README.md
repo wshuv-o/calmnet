@@ -83,7 +83,17 @@ the Walk-Stop contrast is kept (0.37); on cohort B much of the contrast as well 
 
 ![Reference maps](assets/fig_refmaps.png)
 
-
+## BibTEX
+```
+@article{10.1088/1741-2552/aecafb,
+	author={Abha, Esm E Moula Chowdhury and Suva, Md Wahiduzzaman and Islam, Md Tauhidul and Sajin, Md. Imtiaj Alam and Chayon, Hasibur Rashid},
+	title={Adaptive tangent-space features for cross-session EEG movement-intent decoding under temporally structured test streams},
+	journal={Journal of Neural Engineering},
+	url={http://iopscience.iop.org/article/10.1088/1741-2552/aecafb},
+	year={2026},
+	abstract={Objective. Cross-session changes in Electroencephalography (EEG) spatial statistics can degrade movement-intent decoding and motivate repeated recalibration. We ask whether explicit covariance features improve cross-session decoding when their reference is updated during inference, and how that adaptation should relate to the stream's temporal structure.&#xD;&#xD;Approach. A log-power convolutional decoder is augmented with an adaptive tangent-space branch: each window's shrinkage-regularized covariance is mapped to the tangent space at a running reference estimated from incoming EEG without test labels, then fused with the convolutional embedding. We characterize adaptation by the reference memory µ relative to the median single-class block duration τblk. We evaluate five cohorts (51 participants, three data-split seeds) against the stem alone and eight published neural decoders trained using the same pipeline, with causal processing.&#xD;&#xD;Main results. Under fully causal processing, the branch raised balanced accuracy by 0.048 on a motor-execution cohort held out from model development, by 0.042 on a motor-imagery cohort recorded on two days, and by 0.036 and 0.010 on two exoskeleton cohorts, and raised the threshold-independent area under the ROC curve on the first two. On the fifth cohort, the only one whose median class block outlasted the estimator memory, accuracy fell by 0.170. Within the held-out cohort, a memory below its five-window block reversed the effect (+0.076 to −0.077) when each batch entered its own reference, and mapping each batch before it entered the reference turned −0.080 into +0.069. In 34 of 35 configurations, the sign followed how far the reference's class composition moved with the class.&#xD;&#xD;Significance. Adaptive covariance features improve cross-session EEG decoding when the running reference averages over task states. The estimator memory, the class-block duration and the update order determine whether it does, and all three are known from the fitting recordings, so the operating regime can be checked before deployment.}
+}
+```
 ## License
 
 MIT
